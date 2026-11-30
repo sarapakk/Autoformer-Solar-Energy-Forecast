@@ -1,6 +1,5 @@
 # Day-ahead PV power forecasting with Autoformer
 
-*Short technical report — one of 17 models (7 machine-learning, 10 deep-learning) evaluated in the same benchmark.*
 
 ## Abstract
 
